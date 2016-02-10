@@ -27,3 +27,6 @@ In case you want to build `polar-dashboard-upgrade-tool` yourself you'll need th
 **Note:**
 
 As alternative (and for those who aren't used to the terminal) you can also right click on the `.jar binary` and select `Open with` --> `Java 8 Runtime` (or something similar)
+
+###Exploring the GUI / Usage Guide
+Please refer to the [GUI Explanation Wiki-Page](https://github.com/PDDStudio/polar-dashboard-upgrade-tool/wiki/GUI-Explanation) to get an overview of the GUI's look and feel.
